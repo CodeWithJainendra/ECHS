@@ -1,0 +1,15 @@
+{
+  "india": {
+    "kpis": [
+      { "label": "Med approval efficiency", "value": "87%", "sub": "Target: 85%" },
+      { "label": "BPA efficiency", "value": "79%", "sub": "Target: 90%" },
+      { "label": "Post-audit efficiency", "value": "83%", "sub": "On track" },
+      { "label": "Concurrent audit score", "value": "79%", "sub": "Avg agencies" },
+      { "label": "Pharma spend", "value": "₹18.4L", "sub": "+12% MoM" },
+      { "label": "Flagged pharma bills", "value": "94", "sub": "Review" }
+    ],
+    "mapMetric": 87
+  },
+  "states": {},
+  "districts": {}
+}

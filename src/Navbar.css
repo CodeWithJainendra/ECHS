@@ -1,0 +1,189 @@
+.navbar {
+  height: 64px;
+  background: linear-gradient(100deg, #0f2044 0%, #1e4a7c 50%, #0369a1 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  gap: 18px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 20px rgba(10, 30, 66, 0.35);
+}
+
+/* Hamburger Menu Button */
+.hamburger-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  color: #ffffff;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+  flex-shrink: 0;
+}
+
+.hamburger-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+.hamburger-icon {
+  width: 18px;
+  height: 18px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.nb-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ffffff;
+  flex: 1;
+  letter-spacing: -0.3px;
+}
+
+.nb-pill {
+  font-size: 11.5px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1.5px solid rgba(255, 255, 255, 0.22);
+  color: rgba(255, 255, 255, 0.75);
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.07);
+  transition: all 0.2s ease;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+}
+
+.nb-pill:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.45);
+  color: #ffffff;
+}
+
+.nb-pill.sel {
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.12);
+}
+
+.nb-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #34d399;
+  flex-shrink: 0;
+  animation: pulse 2.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.5);
+  }
+  50% {
+    opacity: 0.85;
+    box-shadow: 0 0 0 3px rgba(52, 211, 153, 0);
+  }
+}
+
+.nb-lbl {
+  font-size: 11.5px;
+  color: #34d399;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+
+/* Hamburger Menu Button */
+.hamburger-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  color: #ffffff;
+  border-radius: 8px;
+  transition: all 0.25s ease;
+  flex-shrink: 0;
+}
+
+.hamburger-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+.hamburger-icon {
+  width: 20px;
+  height: 20px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.nb-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  flex: 1;
+  letter-spacing: -0.5px;
+}
+
+.nb-pill {
+  font-size: 12px;
+  padding: 8px 16px;
+  border-radius: 24px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.8);
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.1);
+  transition: all 0.25s ease;
+  font-weight: 600;
+}
+
+.nb-pill:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.6);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.nb-pill.sel {
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  border-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.2);
+}
+
+.nb-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #00d084;
+  flex-shrink: 0;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.nb-lbl {
+  font-size: 12px;
+  color: #00d084;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
